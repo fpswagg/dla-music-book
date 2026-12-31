@@ -1,7 +1,14 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
 
+/** On Vercel, the API runs next to the database; only sign-in stays with the pages. Unset on the server itself. */
+const apiOrigin = process.env.API_ORIGIN?.replace(/\/$/, "");
+
 const nextConfig: NextConfig = {
+  async rewrites() {
+    if (!apiOrigin) return [];
+    return { beforeFiles: [{ source: "/api/:path((?!auth/|account/).*)", destination: `${apiOrigin}/api/:path` }], afterFiles: [], fallback: [] };
+  },
   images: {
     remotePatterns: [{ protocol: "https", hostname: "sastorage.fpswagg.site", pathname: "/files/**" }],
   },

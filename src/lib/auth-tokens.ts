@@ -3,7 +3,7 @@ import { createHash, randomBytes } from "node:crypto";
 import { prisma } from "./prisma";
 import { getSiteUrl } from "./config";
 
-export type TokenKind = "verify" | "reset" | "magic";
+export type TokenKind = "verify" | "reset" | "magic" | "app";
 
 const sha = (s: string) => createHash("sha256").update(s).digest("hex");
 

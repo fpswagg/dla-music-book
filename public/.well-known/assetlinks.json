@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "site.fpswagg.myenge",
+      "sha256_cert_fingerprints": ["61:13:D8:AB:7F:0B:AF:D7:43:DC:C8:4F:AF:F0:C3:73:87:EC:A4:BC:11:0A:3E:D2:6E:01:E9:28:1F:30:D2:F8"]
+    }
+  }
+]

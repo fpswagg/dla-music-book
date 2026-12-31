@@ -49,6 +49,9 @@ export default async function HomePage() {
       <Link href="/songs" className="mt-6 text-[13px] text-green-muted no-underline hover:text-deep">
         {t("browseAll")} →
       </Link>
+      <Link href="/telecharger" className="mt-3 py-2 text-[13px] text-green-muted no-underline hover:text-deep">
+        {t("getApp")} →
+      </Link>
     </div>
   );
 }

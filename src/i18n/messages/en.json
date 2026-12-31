@@ -24,7 +24,8 @@
     "siteNavigation": "Site navigation",
     "hymnals": "Sources",
     "programmes": "Service programmes",
-    "contribute": "Contribute"
+    "contribute": "Contribute",
+    "app": "The app"
   },
   "footer": {
     "description": "Myenge ma bonakristo — Christian hymn book for worship and fellowship."
@@ -60,7 +61,8 @@
     "recent": "Recently opened",
     "tagline": "The hymn book, always at hand.",
     "gotoPlaceholder": "Hymn number",
-    "gotoMissing": "This number is not online yet"
+    "gotoMissing": "This number is not online yet",
+    "getApp": "Get the Android app"
   },
   "songs": {
     "title": "Hymns",
@@ -173,7 +175,11 @@
     "errorRateLimit": "Too many attempts. Try again in a minute.",
     "errorGeneric": "Something went wrong. Please try again.",
     "errorTokenInvalid": "This link is no longer valid. Ask for a new one.",
-    "errorPasswordMismatch": "The two passwords do not match."
+    "errorPasswordMismatch": "The two passwords do not match.",
+    "appTitle": "Connect the app",
+    "appIntro": "The Myenge app on this phone will use the account {name}.",
+    "appOpen": "Go back to the app",
+    "appInvalid": "This link is no longer valid. In the app, tap “Sign in” again."
   },
   "dashboard": {
     "title": "My Dashboard",
@@ -874,5 +880,20 @@
       "correction": "AI correction",
       "singing": "AI singing"
     }
+  },
+  "app": {
+    "title": "The Myenge app",
+    "lead": "Type the number and sing. Every hymn stays on the phone, even with no connection.",
+    "download": "Download for Android",
+    "details": "Version {version} · {size} MB · Android 7 or later",
+    "shotBoard": "Number 124 shown in the app, with the hymn’s title",
+    "shotReader": "The words of hymn 124 in the app",
+    "installTitle": "Install it",
+    "step1": "Tap the button, then open the downloaded file.",
+    "step2": "If Android asks, allow your browser to install apps.",
+    "step3": "Tap Install. After that, the app works with no connection.",
+    "iphone": "On iPhone",
+    "iphoneText": "There is no app yet. Open this site in Safari, tap Share, then “Add to Home Screen”.",
+    "metaDescription": "Every hymn of Myenge ma bonakristo in an Android app, even with no connection."
   }
 }

@@ -21,6 +21,7 @@ export async function Header() {
     { href: "/dashboard/programmes", label: t("programmes") },
     { href: "/collections", label: t("collections") },
     { href: "/hymnals", label: t("hymnals") },
+    { href: "/telecharger", label: t("app") },
   ];
 
   return (
@@ -34,7 +35,7 @@ export async function Header() {
           </Link>
           <nav className="hidden md:flex items-center gap-5 mr-3" aria-label={t("siteNavigation")}>
             {links.map((l) => (
-              <Link key={l.href} href={l.href} className={linkClass}>
+              <Link key={l.href} href={l.href} className={`${linkClass} whitespace-nowrap ${l.href === "/telecharger" ? "max-lg:hidden" : ""}`}>
                 {l.label}
               </Link>
             ))}

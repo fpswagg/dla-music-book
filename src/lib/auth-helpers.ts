@@ -1,6 +1,8 @@
 import "server-only";
 import { cache } from "react";
+import { headers } from "next/headers";
 import { auth } from "@/lib/auth";
+import { appSessionUserId, bearer } from "@/lib/app-sessions";
 import { prisma } from "@/lib/prisma";
 import { isAuthConfigured, isMockMode } from "@/lib/config";
 import { getMockCurrentUser } from "@/lib/mock/provider";
@@ -23,8 +25,9 @@ export const getCurrentUser = cache(async (): Promise<AppUser | null> => {
 
   if (!prisma || !isAuthConfigured()) return null;
 
-  const session = await auth().catch(() => null);
-  const id = (session?.user as { id?: string } | undefined)?.id;
+  // The phone app sends its own token; the website uses the cookie.
+  const token = bearer(await headers());
+  const id = token ? await appSessionUserId(token) : ((await auth().catch(() => null))?.user as { id?: string } | undefined)?.id;
   if (!id) return null;
   const u = await prisma.user.findUnique({ where: { id } });
   if (!u || u.banned) return null;

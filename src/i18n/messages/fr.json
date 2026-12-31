@@ -24,7 +24,8 @@
     "siteNavigation": "Navigation du site",
     "hymnals": "Sources",
     "programmes": "Programmes du culte",
-    "contribute": "Contribuer"
+    "contribute": "Contribuer",
+    "app": "L’appli"
   },
   "footer": {
     "description": "Myenge ma bonakristo — recueil de cantiques chrétiens pour le culte et le partage."
@@ -60,7 +61,8 @@
     "recent": "Ouverts récemment",
     "tagline": "Le livre de cantiques, toujours à portée de main.",
     "gotoPlaceholder": "N° du cantique",
-    "gotoMissing": "Ce numéro n'est pas encore en ligne"
+    "gotoMissing": "Ce numéro n'est pas encore en ligne",
+    "getApp": "Télécharger l’appli Android"
   },
   "songs": {
     "title": "Cantiques",
@@ -173,7 +175,11 @@
     "errorRateLimit": "Trop d'essais. Réessayez dans une minute.",
     "errorGeneric": "Quelque chose n'a pas marché. Réessayez.",
     "errorTokenInvalid": "Ce lien n'est plus valable. Demandez-en un nouveau.",
-    "errorPasswordMismatch": "Les deux mots de passe ne correspondent pas."
+    "errorPasswordMismatch": "Les deux mots de passe ne correspondent pas.",
+    "appTitle": "Connecter l’appli",
+    "appIntro": "L’appli Myenge de ce téléphone utilisera le compte {name}.",
+    "appOpen": "Retourner dans l’appli",
+    "appInvalid": "Ce lien n’est plus valable. Dans l’appli, touchez à nouveau « Se connecter »."
   },
   "dashboard": {
     "title": "Mon tableau de bord",
@@ -874,5 +880,20 @@
       "correction": "Correction IA",
       "singing": "Chant IA"
     }
+  },
+  "app": {
+    "title": "L’appli Myenge",
+    "lead": "Tapez le numéro, chantez. Tous les cantiques restent dans le téléphone, même sans connexion.",
+    "download": "Télécharger pour Android",
+    "details": "Version {version} · {size} Mo · Android 7 ou plus récent",
+    "shotBoard": "Le numéro 124 affiché dans l’appli, avec le titre du cantique",
+    "shotReader": "Les paroles du cantique 124 dans l’appli",
+    "installTitle": "Installer",
+    "step1": "Touchez le bouton, puis ouvrez le fichier téléchargé.",
+    "step2": "Si Android le demande, autorisez votre navigateur à installer des applis.",
+    "step3": "Touchez Installer. Ensuite, l’appli marche sans connexion.",
+    "iphone": "Sur iPhone",
+    "iphoneText": "L’appli n’existe pas encore. Ouvrez ce site dans Safari, touchez Partager, puis « Sur l’écran d’accueil ».",
+    "metaDescription": "Tous les cantiques de Myenge ma bonakristo dans une appli Android, même sans connexion."
   }
 }
